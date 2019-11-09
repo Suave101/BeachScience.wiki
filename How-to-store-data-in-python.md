@@ -1,7 +1,7 @@
 First, you need to know what you need, you will need the following:
 1. A text file
-2. A python file (Just make a text file and change it from .txt to .py)
-3. A python Text Editor
+2. A python file click [here](https://github.com/Suave101/BeachScience/wiki/How-to-Make-a-Python-File) to learn how to make one
+3. A python Text Editor [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows) recommended
 
 Next, you need to know what you named your text file.
 
